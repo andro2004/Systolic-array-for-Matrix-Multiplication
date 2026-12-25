@@ -46,7 +46,7 @@ begin:Row
 end
 for(m=0;m<N_SIZE;m=m+1)begin:MUX_OUT
 	   mux #(.DATAWIDTH(DATAWIDTH),.N_SIZE(N_SIZE)) mux_out
-        (.in(Mux_in[m]),.out(matrix_c_out[m]),.sel(counter_out-(N_SIZE-1)));
+        (.in(Mux_in[m]),.out(matrix_c_out[m]),.sel(counter_out - (N_SIZE - 1)));
 	end
 endgenerate
 endmodule
